@@ -1,0 +1,357 @@
+.admin_page {
+  min-height: calc(100vh - 5rem);
+  padding-top: 3rem;
+  padding-bottom: 6rem;
+  background: #f8fafc;
+}
+
+.admin_header {
+  margin-bottom: 1.5rem;
+}
+
+.admin_header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 3rem;
+  letter-spacing: -0.0625rem;
+  color: #0f172a;
+}
+
+.admin_header p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #64748b;
+}
+
+.admin_tabs {
+  position: sticky;
+  top: 5rem;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 0.375rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+}
+
+.admin_tabs a {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  text-decoration: none;
+  color: #334155;
+  border-radius: 0.5rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.admin_tabs a:hover {
+  background: #f1f5f9;
+}
+
+.admin_tabs a.active {
+  color: #4f46e5;
+  background: #eef2ff;
+}
+
+.admin_tabs a:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.admin_section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  scroll-margin-top: 10rem;
+}
+
+.admin_section h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.75rem;
+  color: #0f172a;
+}
+
+.admin_subsection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.admin_subsection h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: #0f172a;
+}
+
+.admin_form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto auto auto;
+  gap: 1.25rem 1.5rem;
+}
+
+.admin_field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.admin_field--full,
+.admin_actions {
+  grid-column: 1 / -1;
+}
+
+.admin_field label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  color: #0f172a;
+}
+
+.admin_field input,
+.admin_field select,
+.admin_field textarea,
+.admin_status_select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #0f172a;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin_field textarea {
+  resize: vertical;
+}
+
+.admin_field input::placeholder,
+.admin_field textarea::placeholder {
+  color: #94a3b8;
+}
+
+.admin_field input:focus,
+.admin_field select:focus,
+.admin_field textarea:focus,
+.admin_status_select:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.admin_status_select {
+  min-width: 9rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.admin_actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.admin_button {
+  padding: 0.875rem 1.5rem;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: #fff;
+  background: #4f46e5;
+  border: 0;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.admin_button:hover {
+  background: #4338ca;
+}
+
+.admin_button:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.admin_table_wrap {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+}
+
+.admin_table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.admin_table th,
+.admin_table td {
+  padding: 0.875rem 1rem;
+  text-align: left;
+  vertical-align: middle;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin_table th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03125rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.admin_table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.admin_table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.admin_product {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.admin_product img {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.admin_empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.75rem;
+}
+
+.admin_empty p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #64748b;
+}
+
+@media (max-width: 767px) {
+  .admin_page {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+  }
+
+  .admin_header h1 {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  .admin_tabs {
+    position: static;
+    width: 100%;
+  }
+
+  .admin_tabs a {
+    flex: 1;
+    padding: 0.625rem 0.75rem;
+    text-align: center;
+  }
+
+  .admin_section {
+    padding: 1.25rem;
+    scroll-margin-top: 2rem;
+  }
+
+  .admin_form {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .admin_actions {
+    justify-content: stretch;
+  }
+
+  .admin_button {
+    width: 100%;
+  }
+
+  /* Orders and users tables stack into cards on phones */
+  #orders .admin_table thead,
+  #users .admin_table thead {
+    display: none;
+  }
+
+  #orders .admin_table,
+  #orders .admin_table tbody,
+  #orders .admin_table tr,
+  #orders .admin_table td,
+  #users .admin_table,
+  #users .admin_table tbody,
+  #users .admin_table tr,
+  #users .admin_table td {
+    display: block;
+    width: 100%;
+  }
+
+  #orders .admin_table tr,
+  #users .admin_table tr {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  #orders .admin_table td,
+  #users .admin_table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    text-align: right;
+    border-bottom: 0;
+  }
+
+  #orders .admin_table td::before,
+  #users .admin_table td::before {
+    content: attr(data-label);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: left;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+}
