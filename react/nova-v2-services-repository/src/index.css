@@ -1,0 +1,33 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0px auto;
+}
+
+.section-padding {
+  padding: 5rem 2rem;
+}
+
+@media (max-width: 767px) {
+  .section-padding {
+    padding: 3rem 1rem;
+  }
+}
