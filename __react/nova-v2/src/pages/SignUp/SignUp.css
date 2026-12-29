@@ -1,0 +1,129 @@
+.auth_page {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 5rem);
+  padding: 4rem 1rem;
+  background: #f8fafc;
+}
+
+.auth_container {
+  width: 100%;
+  max-width: 28rem;
+  padding: 2.5rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+}
+
+.auth_container h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 2.25rem;
+  letter-spacing: -0.03125rem;
+  color: #0f172a;
+}
+
+.auth_container > p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  color: #64748b;
+}
+
+.auth_container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.auth_field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.auth_field label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  color: #0f172a;
+}
+
+.auth_field input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #0f172a;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth_field input::placeholder {
+  color: #94a3b8;
+}
+
+.auth_field input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.auth_container button[type="submit"] {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: #fff;
+  background: #4f46e5;
+  border: 0;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth_container button[type="submit"]:hover {
+  background: #4338ca;
+}
+
+.auth_container button[type="submit"]:focus-visible,
+.auth_container a:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.auth_container form + p {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  text-align: center;
+  color: #64748b;
+}
+
+.auth_container form + p a {
+  font-weight: 600;
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.auth_container form + p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .auth_page {
+    padding: 2rem 1rem;
+  }
+
+  .auth_container {
+    padding: 1.5rem;
+  }
+}
